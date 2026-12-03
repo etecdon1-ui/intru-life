@@ -1,5 +1,5 @@
 // REPLACE THIS WITH YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz0c1P60z2QdfQ8BRy6CDnmguaUtrHif1Qmhz0Crb-dVf6VX1P6YLqLMk4SLDM3-3ur/exec";https://script.google.com/macros/s/AKfycbz0c1P60z2QdfQ8BRy6CDnmguaUtrHif1Qmhz0Crb-dVf6VX1P6YLqLMk4SLDM3-3ur/exec
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz0c1P60z2QdfQ8BRy6CDnmguaUtrHif1Qmhz0Crb-dVf6VX1P6YLqLMk4SLDM3-3ur/exec";
 
 const FALLBACK_PRODUCTS = [
   {
