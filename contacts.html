@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Private Showroom | Intru Life</title>
+  <meta name="description" content="Book a private instrument audition or contact Intru Life customer concierge for custom band orders and GCash verification.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="brand-logo">Intru <span>Life</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Atelier</a></li>
+        <li><a href="products.html">Collection</a></li>
+        <li><a href="contact.html" class="active">Concierge</a></li>
+        <li><button class="cart-trigger" onclick="openCartModal()">Vault (<span class="cart-count">0</span>)</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="section-header">
+      <span>Private Client Services</span>
+      <h2>Visit Our Flagship Listening Lounge</h2>
+    </div>
+
+    <div class="split-grid">
+      <div>
+        <h3 style="font-size:1.8rem; color:var(--gold-primary); margin-bottom:0.8rem;">Showroom & Acoustics Suite</h3>
+        <p style="color:var(--text-muted); margin-bottom:1.2rem;">
+          Experience our custom drum kits, guitars, and brass in an acoustically treated private room. Walk-ins welcome; private band auditions by appointment.
+        </p>
+        <p style="margin-bottom:1.5rem; font-size:0.9rem;">
+          <strong>Address:</strong> Bonifacio High Street Central, Taguig, Metro Manila<br>
+          <strong>Concierge Line:</strong> +63 917 888 4687<br>
+          <strong>Hours:</strong> Tuesday – Sunday, 11:00 AM – 8:00 PM
+        </p>
+        <iframe
+          class="map-frame"
+          title="Intru Life Showroom Location"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=121.0450%2C14.5480%2C121.0560%2C14.5550&amp;layer=mapnik&amp;marker=14.5515%2C121.0505">
+        </iframe>
+      </div>
+
+      <form class="luxury-form" id="contact-form" style="width:100%;">
+        <h3 style="font-size:1.6rem; color:var(--gold-primary); margin-bottom:1.2rem;">Direct Concierge Inquiry</h3>
+        <div class="form-group">
+          <label for="inq-name">Full Name</label>
+          <input type="text" id="inq-name" required>
+        </div>
+        <div class="form-group">
+          <label for="inq-email">Email Address</label>
+          <input type="email" id="inq-email" required>
+        </div>
+        <div class="form-group">
+          <label for="inq-subject">Inquiry Type</label>
+          <select id="inq-subject">
+            <option value="Private Audition">Book a Private Instrument Audition</option>
+            <option value="Order Status">GCash Order Verification & Tracking</option>
+            <option value="Band Package">Custom Full-Band Package Quote</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="inq-message">Message</label>
+          <textarea id="inq-message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-gold" style="width:100%;">Send to Concierge</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- GCash Cart & Checkout Modal -->
+  <div class="modal-overlay" id="cart-modal">
+    <div class="modal-box">
+      <button class="close-modal" onclick="closeCartModal()">✕</button>
+      <h2 style="color:var(--gold-primary); margin-bottom:1rem;">Private Acquisition Vault</h2>
+      <div id="cart-items-list"></div>
+      <div style="display:flex; justify-content:space-between; font-size:1.25rem; margin:1.2rem 0; font-family:var(--font-serif);">
+        <span>Total Investment:</span>
+        <strong id="cart-total-amount" style="color:var(--gold-light);">₱0</strong>
+      </div>
+      <div id="gcash-checkout-section">
+        <div class="gcash-box">
+          <strong>EXCLUSIVE PAYMENT METHOD: GCASH QR</strong>
+          <img src="assets/gcash-qr.png" alt="Intru Life Official GCash QR Code">
+          <small>Scan via GCash App, send exact total, and enter your 13-digit Reference No. below.</small>
+        </div>
+        <form id="gcash-order-form">
+          <div class="form-group"><label for="cust-name">Full Name</label><input type="text" id="cust-name" required></div>
+          <div class="form-group"><label for="cust-email">Email Address</label><input type="email" id="cust-email" required></div>
+          <div class="form-group"><label for="cust-phone">Mobile Number</label><input type="tel" id="cust-phone" required></div>
+          <div class="form-group"><label for="cust-address">Insured Delivery Address</label><textarea id="cust-address" rows="2" required></textarea></div>
+          <div class="form-group"><label for="gcash-ref">GCash Reference Number (13 Digits)</label><input type="text" id="gcash-ref" required></div>
+          <button type="submit" class="btn-gold" style="width:100%;">Confirm GCash Payment</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="brand-logo">Intru <span>Life</span></div>
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <p class="copyright">© 2026 Intru Life Luxury Musical Instruments. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

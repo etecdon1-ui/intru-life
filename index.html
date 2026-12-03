@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Intru Life | Luxury Band Instruments & Bespoke Musical Gear</title>
+  <meta name="description" content="Intru Life curates luxury band instruments including custom maple drum sets, sovereign electric guitars, jazz basses, tenor saxophones, acoustics, and stage keyboards.">
+  <meta name="keywords" content="Intru Life, luxury musical instruments, band instruments Philippines, drum set, electric guitar, bass guitar, saxophone, acoustic guitar, stage keyboard">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicStore",
+    "name": "Intru Life",
+    "description": "Luxury band instruments and bespoke stage equipment.",
+    "paymentAccepted": "GCash"
+  }
+  </script>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="brand-logo">Intru <span>Life</span></a>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">Atelier</a></li>
+        <li><a href="products.html">Collection</a></li>
+        <li><a href="contact.html">Concierge</a></li>
+        <li><button class="cart-trigger" onclick="openCartModal()">Vault (<span class="cart-count">0</span>)</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-subtitle">Haute Horlogerie of Sound</span>
+        <h1>Crafted for Artists Who Command the Stage.</h1>
+        <p>Intru Life curates museum-grade drum kits, custom guitars, brass, and weighted stage keyboards engineered for uncompromising acoustic perfection.</p>
+        <a href="products.html" class="btn-gold">Explore the Collection</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <span>Curated Selection</span>
+        <h2>Signature Band Instruments</h2>
+      </div>
+      <div class="product-grid" id="featured-products"></div>
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="products.html" class="btn-outline">View All Six Flagship Models</a>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-charcoal); border-top: 1px solid var(--border-subtle);">
+      <div class="section-header">
+        <span>Artist Endorsements</span>
+        <h2>Testimonials & Reviews</h2>
+      </div>
+      <div class="reviews-grid" id="reviews-list">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"The Vespera Electric arrived set up to perfection. Sustain and tonal clarity are unmatched."</p>
+          <div class="review-author">Marco Reyes — Session Guitarist</div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">"Our brass section upgraded to the Velour Tenor Saxophones. Rich projection right out of the velvet case."</p>
+          <div class="review-author">Elena Vance — Jazz Ensemble Director</div>
+        </div>
+      </div>
+
+      <form class="luxury-form" id="review-form">
+        <h3 style="margin-bottom:1.2rem; color:var(--gold-primary); font-size:1.5rem;">Share Your Performance Review</h3>
+        <div class="form-group">
+          <label for="rev-author">Artist / Full Name</label>
+          <input type="text" id="rev-author" required placeholder="e.g., Julian Cruz">
+        </div>
+        <div class="form-group">
+          <label for="rev-role">Instrument / Band Role</label>
+          <input type="text" id="rev-role" required placeholder="e.g., Lead Drummer">
+        </div>
+        <div class="form-group">
+          <label for="rev-rating">Rating</label>
+          <select id="rev-rating">
+            <option value="5">★★★★★ (5/5 Masterpiece)</option>
+            <option value="4">★★★★☆ (4/5 Exceptional)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="rev-comment">Your Experience</label>
+          <textarea id="rev-comment" rows="3" required placeholder="Describe tone, build quality, and delivery..."></textarea>
+        </div>
+        <button type="submit" class="btn-gold">Publish Review</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- GCash Cart & Checkout Modal -->
+  <div class="modal-overlay" id="cart-modal">
+    <div class="modal-box">
+      <button class="close-modal" onclick="closeCartModal()">✕</button>
+      <h2 style="color:var(--gold-primary); margin-bottom:1rem;">Private Acquisition Vault</h2>
+      <div id="cart-items-list"></div>
+      <div style="display:flex; justify-content:space-between; font-size:1.25rem; margin:1.2rem 0; font-family:var(--font-serif);">
+        <span>Total Investment:</span>
+        <strong id="cart-total-amount" style="color:var(--gold-light);">₱0</strong>
+      </div>
+
+      <div id="gcash-checkout-section">
+        <div class="gcash-box">
+          <strong>EXCLUSIVE PAYMENT METHOD: GCASH QR</strong>
+          <img src="assets/gcash-qr.png" alt="Intru Life Official GCash QR Code">
+          <small>Scan via GCash App, send exact total, and enter your 13-digit Reference No. below.</small>
+        </div>
+
+        <form id="gcash-order-form">
+          <div class="form-group">
+            <label for="cust-name">Full Name</label>
+            <input type="text" id="cust-name" required>
+          </div>
+          <div class="form-group">
+            <label for="cust-email">Email Address</label>
+            <input type="email" id="cust-email" required>
+          </div>
+          <div class="form-group">
+            <label for="cust-phone">Mobile Number</label>
+            <input type="tel" id="cust-phone" required>
+          </div>
+          <div class="form-group">
+            <label for="cust-address">Insured Delivery Address</label>
+            <textarea id="cust-address" rows="2" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="gcash-ref">GCash Reference Number (13 Digits)</label>
+            <input type="text" id="gcash-ref" required placeholder="e.g., 8014928374615">
+          </div>
+          <button type="submit" class="btn-gold" style="width:100%;">Confirm GCash Payment</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="brand-logo">Intru <span>Life</span></div>
+    <div class="social-links">
+      <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://facebook.com" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <p class="copyright">© 2026 Intru Life Luxury Musical Instruments. All Rights Reserved.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>
